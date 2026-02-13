@@ -1,0 +1,168 @@
+{
+	"personal": {
+		"name": "Antoine Bon",
+		"title": "Développeur Full Stack",
+		"experienceSummary": "6 ans d'expérience"
+	},
+	"contact": {
+		"phone": "07 82 08 41 75",
+		"email": "bon.antoine.ab@gmail.com",
+		"website": "http://debonmatin.free.fr/monpremierjeu/Ex1.html",
+		"linkedin": "https://www.linkedin.com/in/antoine-bon-1b23b012b/",
+		"github": "https://github.com/BonAntoine"
+	},
+	"skills": {
+		"frontend": [
+			"Typescript",
+			"VueJS",
+			"React",
+			"Angular",
+			"Svelte",
+			"Tailwind",
+			"BabylonJS",
+			"ThreeJS"
+		],
+		"backend / data": ["NestJS", "Node.js", "Go", "PostgreSQL", "MongoDB"],
+		"outils": ["ESLint", "Prettier", "i18n", "Datadog", "GTM", "Statsig", "Jira", "Confluence"],
+		"Principes / méthodologies": ["Agile", "TDD", "kiss", "DDD", "DRY", "SOLID", "Atomic design", "Gitflow", "Lead tech", "Scrum"]
+	},
+	"education": [
+		{
+			"degree": "Master E-Services",
+			"period": "2019 - 2021",
+			"details": "Campus de Lille 1, alternance Atos"
+		},
+		{
+			"degree": "DUT et Licence 3",
+			"period": "2018 - 2019",
+			"details": "Stage à Glasgow, projet websocket"
+		},
+		{
+			"degree": "Bac S spé ISN",
+			"period": "2015 - 2016",
+			"details": "Projet <a class=\"text-justify underline\" href=\"http://debonmatin.free.fr/monpremierjeu/Ex1.html\">Warcross</a>"
+		}
+	],
+	"trainings": [
+		{
+			"name": "Datadog Training",
+			"date": "Mars 2025"
+		},
+		{
+			"name": "ThreeJS",
+			"date": "Mai 2024"
+		},
+		{
+			"name": "VueJS",
+			"date": "Janvier 2024"
+		},
+		{
+			"name": "Sécurité web m2i",
+			"date": "Mars 2024"
+		},
+		{
+			"name": "Industrialisation et automatisation des tests",
+			"date": "Mai 2022"
+		}
+	],
+	"interests": ["Course à pied", "Trail", "Randonnée"],
+	"experience": [
+		{
+			"company": "Decathlon",
+			"role": "Développeur Front-end dans l'E-commerce",
+			"type": "Freelance",
+			"period": "Décembre 2024 - Décembre 2025",
+			"description": "Développement d'AB Tests pour le site de Decathlon.fr, maintenance et déploiement de l'environnement de production",
+			"responsibilities": [
+				"Développement front-end avec Svelte et Tailwind",
+				"Communication avec équipes internes et externes et rédaction de documentation techniques",
+				"Tests unitaires (Jest) et tests d’intégration (Cucumber, Svelte Testing Library)",
+				"Utilisation de CMS et outils d'analyse (Strapi, PhraseApp, Nemo, Statsig, DY, Datadog)",
+				"Implémentation d'outils externes comme Bambuser"
+			],
+			"technologies": [
+				"Svelte",
+				"Tailwind",
+				"Github",
+				"GCP",
+				"GTM",
+				"Jest",
+				"Cucumber",
+				"Playwright",
+				"Figma",
+				"Jira",
+				"Confluence"
+			]
+		},
+		{
+			"company": "Renault Group",
+			"role": "Lead engineer Full Stack dans l'industrie",
+			"period": "Avril 2024 - Novembre 2024",
+			"description": "Application de centralisation de KPI pour usines de production, piloté à distance et affichée sur écrans géants",
+			"responsibilities": [
+				"Implémentation de tests unitaires (white box)",
+				"Utilisation de l'API Looker de Google",
+				"Utilisation des Websockets avec Socket.io et de Tailwind pour le style"
+			],
+			"technologies": [
+				"Node.js",
+				"NestJS",
+				"Socket.io",
+				"Tailwind",
+				"Looker API",
+				"ThreeJS",
+				"Gsap"
+			]
+		},
+		{
+			"company": "Sanofi",
+			"role": "Full Stack dans l'industrie pharmaceutique",
+			"period": "Février 2024 - Mai 2024",
+			"description": "Création d'un centralisateur et comparateur de KPI pour les différentes usines avec gestion d'éléments de conseils de performance",
+			"responsibilities": [
+				"Mise en place d'un système d'alerte email pour les KPI avec, nestJS et NextJS",
+				"Querying PostgreSQL avec TypeORM pour la partie BDD"
+			],
+			"technologies": ["NestJS", "NextJS", "PostgreSQL", "TypeORM"]
+		},
+
+		{
+			"company": "Renault France",
+			"role": "Front-end & Lead Architect",
+			"period": "Novembre 2022 - Fevrier 2024",
+			"description": "Outil de gestion interne à l'entreprise client, avec un modèle de données à remanier et de multiples contraintes",
+			"responsibilities": [
+				"Développement de formulaires dynamiques complexes avec sauvegarde automatique",
+				"Travail dans une équipe à travers l'internationale",
+				"Lead engineer et force de proposition auprès des UX/UI, DBA, Backend, testeur et PO"
+			],
+			"technologies": ["React", "Typescript", "Cypress"]
+		},
+
+		{
+			"company": "Interne, SNCF, Ugap",
+			"role": "Full Stack - GCP & 3D",
+			"period": "Avril 2019 - Juillet 2022",
+			"description": "",
+			"responsibilities": [
+				"Création d'un site web d'édition et de visualisation de contenu immersif 3D en interne chez Atos, et pour des clients finaux comme la SNCF, ou musées et magasins",
+				"Développement d'un site web contenant des formulaires avec une gestion de droit pour un acteur du secteur public",
+				"Développement d'un outil interne de gestion de ressources, d'emploi du temps et de coût"
+			],
+			"technologies": [
+				"React",
+				"VueJS",
+				"Angular",
+				"Gitlab",
+				"BabylonJS",
+				"ThreeJS",
+				"GCP",
+				"NodeJS",
+				"OpenProject",
+				"MongoDB",
+				"Cypress",
+				"docker"
+			]
+		}
+	]
+}
