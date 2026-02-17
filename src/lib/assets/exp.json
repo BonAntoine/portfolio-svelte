@@ -76,7 +76,7 @@
 			"responsibilities": [
 				"Développement front-end avec Svelte et Tailwind",
 				"Communication avec équipes internes et externes et rédaction de documentation techniques",
-				"Tests unitaires (Jest) et tests d’intégration (Cucumber, Svelte Testing Library)",
+				"Tests unitaires (Jest) et tests d’intégration (Cucumber, Svelte Testing Library, Playwright)",
 				"Utilisation de CMS et outils d'analyse (Strapi, PhraseApp, Nemo, Statsig, DY, Datadog)",
 				"Implémentation d'outils externes comme Bambuser"
 			],
@@ -91,7 +91,8 @@
 				"Playwright",
 				"Figma",
 				"Jira",
-				"Confluence"
+				"Confluence",
+				"Gherkin"
 			]
 		},
 		{
@@ -136,7 +137,7 @@
 				"Travail dans une équipe à travers l'internationale",
 				"Lead engineer et force de proposition auprès des UX/UI, DBA, Backend, testeur et PO"
 			],
-			"technologies": ["React", "Typescript", "Cypress"]
+			"technologies": ["React", "Typescript", "Cypress", "PostgreSQL"]
 		},
 
 		{
