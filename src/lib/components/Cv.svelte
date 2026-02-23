@@ -10,39 +10,38 @@
 	id="cv-sheet"
 	class="mx-auto grid h-[296.8mm] w-[210mm] grid-cols-[70mm_1fr]
          border border-[#d1d5db] bg-[#ffffff] font-sans text-[12px]
-         leading-tight text-[#111111] "
+         leading-tight text-[#111111]"
 >
-
 	<!-- COLONNE GAUCHE -->
 	<aside class="space-y-4 border-r border-[#e5e7eb] bg-[#dcefff] p-6">
 		<img class="mx-auto h-42 w-42 rounded-full bg-cover bg-no-repeat" src={profil} alt="profil" />
 
 		<!-- Contact -->
 		<section>
-			<h2 class="section-title">Coordonnées</h2>
-			<h3 class="text-[16px] font-bold">Téléphone</h3>
-			<p class="text-[16px]">{cvContent.contact.phone}</p>
-			<h3 class="text-[16px] font-bold">E-mail</h3>
-			<p class="mb-2 text-[16px]">{cvContent.contact.email}</p>
-
-			<div class="flex space-x-2">
+			<h2 class="pdf-section-title">Coordonnées</h2>
+			<div class="flex">
+				<div class="mr-6">
+					<h3 class="text-[16px] font-bold">Téléphone</h3>
+					<p class="text-[16px]">{cvContent.contact.phone}</p>
+				</div>
 				<div class="inline-flex w-12 rounded bg-white text-white">
 					<a href="https://www.linkedin.com/in/antoine-bon-1b23b012b/" target="”_blank”">
 						<img src={linkedinSrc} alt="linkedin" />
 					</a>
 				</div>
-
-				<div class="inline-flex w-12 rounded bg-white p-2 text-white">
-					<a href="https://github.com/BonAntoine" target="”_blank”">
-						<img src={githubSrc} alt="github" />
-					</a>
-				</div>
 			</div>
+			<h3 class="text-[16px] font-bold">E-mail</h3>
+			<p class="mb-2 text-[16px]">{cvContent.contact.email}</p>
+
+			<h3 class="text-[16px] font-bold">Portfolio</h3>
+			<a class="mb-2 text-[16px] underline" href="https://antoinebon.com" target="_blank"
+				>antoinebon.com</a
+			>
 		</section>
 
 		<!-- Formation-->
 		<section>
-			<h2 class="section-title">Formations</h2>
+			<h2 class="pdf-section-title">Formations</h2>
 			{#each cvContent.trainings as training}
 				<div class="mb-2">
 					<p class="text-[#333]">{training.name} - {training.date}</p>
@@ -52,7 +51,7 @@
 
 		<!-- Skills -->
 		<section>
-			<h2 class="section-title">Compétences</h2>
+			<h2 class="pdf-section-title">Compétences</h2>
 
 			{#each Object.entries(cvContent.skills) as [group, skills]}
 				<div class="mb-1">
@@ -70,7 +69,7 @@
 
 		<!-- Parcours scolaire -->
 		<section>
-			<h2 class="section-title">Parcours scolaire</h2>
+			<h2 class="pdf-section-title">Parcours scolaire</h2>
 
 			{#each cvContent.education as edu}
 				<div class="mb-2">
@@ -85,7 +84,7 @@
 
 		<!-- Centres d'intérêt -->
 		<section>
-			<h2 class="section-title">Centres d’intérêt</h2>
+			<h2 class="pdf-section-title">Centres d’intérêt</h2>
 			<p>{cvContent.interests.join(' · ')}</p>
 		</section>
 	</aside>
@@ -149,7 +148,7 @@
 </div>
 
 <style>
-	.section-title {
+	.pdf-section-title {
 		font-weight: 600;
 		font-size: 18px;
 		margin-bottom: 10px;

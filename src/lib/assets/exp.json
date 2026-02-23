@@ -14,6 +14,7 @@
 	"skills": {
 		"frontend": [
 			"Typescript",
+			"NextJS",
 			"VueJS",
 			"React",
 			"Angular",
@@ -89,9 +90,6 @@
 				"Jest",
 				"Cucumber",
 				"Playwright",
-				"Figma",
-				"Jira",
-				"Confluence",
 				"Gherkin"
 			]
 		},
@@ -101,13 +99,15 @@
 			"period": "Avril 2024 - Novembre 2024",
 			"description": "Application de centralisation de KPI pour usines de production, piloté à distance et affichée sur écrans géants",
 			"responsibilities": [
-				"Implémentation de tests unitaires (white box)",
-				"Utilisation de l'API Looker de Google",
+				"Implémentation de tests unitaires Front end et backend pour NextJS ",
+				"NestJS et l'API Looker de Google",
 				"Utilisation des Websockets avec Socket.io et de Tailwind pour le style"
 			],
 			"technologies": [
 				"Node.js",
 				"NestJS",
+				"NextJS",
+				"React",
 				"Socket.io",
 				"Tailwind",
 				"Looker API",
